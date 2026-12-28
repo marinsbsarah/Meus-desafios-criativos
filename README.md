@@ -1,4 +1,4 @@
-Morfelyx
+Morfelyx: 
 Assistente de apoio à análise morfológica hematológica.
 
 O Morfelyx é um projeto de assistente científico voltado ao suporte de profissionais de laboratório clínico na rotina de hematologia. Sua proposta é auxiliar na análise morfológica de células sanguíneas, na descrição de características citológicas, na diferenciação de linhagens hematopoiéticas e na organização de hipóteses e diagnósticos diferenciais.
